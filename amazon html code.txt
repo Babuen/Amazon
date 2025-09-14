@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <div class="logo">
+            <img src="amazon-logo.png" height="52px" width="113px">
+        </div>
+        <div class="nav-address">
+            <p class="add-first">Deliver to</p>
+            <div class="add-ion">
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="add-sec">India</p>
+            </div>
+        </div>
+
+        <div class="nav-search">
+            <select class="search-select">
+                <option>All</option>
+            </select>
+            <input type ="text" placeholder="Search Amazon" class="search-input">
+            <div class="search-ion">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="nav-signin">
+            <p><span>Hello,sign in</span></p>
+            <p class="nav-sec">Account & lists</p>
+        </div>
+        <div class="nav-returns">
+            <p><span>Returns</span></p>
+            <p class="nav-sec">& Orders</p>
+        </div>
+        <div class="nav-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart
+        </div>
+        <div class="nav-acc">
+            <i class="fa-solid fa-user"></i>
+            Account
+        </div>
+    </nav>
+</header>
+    <div class="panel">
+        <i class="fa-solid fa-bars"></i>
+        All
+    <div class="panel-ops">
+        <p>Today's  Deals</p>
+            <P>Customer  Service</P>
+            <P>Registry</P>
+            <P></P>Gift  Cards</P>
+            <P>Sell</p>
+    </div>
+    <div class="panel-deals">
+        Shop deals in electronics
+    </div>
+</div>
+
+<div class="hero-sec">
+    <div class="hero-mes">
+        You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.<a>Click here to go to amazon.in</a> 
+    </div>
+</div>
+    
+<div class="shop-sec">
+    <div class="box1 box" >
+        <div class="box-cont">
+            <h2>Health & Persnol Care</h2>
+        <div class="box-img" style="background-image: url('box1.jpg');"></div>
+           <p>See more</p>
+        </div>
+        
+    </div>
+    <div class="box2 box"><div class="box-cont">
+        <h2>Home décor under $50</h2>
+    <div class="box-img" style="background-image: url('box2.jpg');"></div>
+       <p>See more</p>
+    </div></div>
+    <div class="box3 box">
+        <div class="box-cont">
+        <h2>Fantastic Finds for Home</h2>
+    <div class="box-img" style="background-image: url('box19.jpg');"></div>
+       <p>See more</p>
+    </div></div>
+    <div class="box4 box">
+        <div class="box-cont">
+            <h2>Get your game on</h2>
+        <div class="box-img" style="background-image: url('box4.jpg');"></div>
+           <p>See more</p>
+    </div>
+</div>
+<div class="box5 box">
+    <div class="box-cont">
+        <h2>Kitchen & metals</h2>
+    <div class="box-img" style="background-image: url('box17.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box6 box">
+    <div class="box-cont">
+        <h2>Food and Snack</h2>
+    <div class="box-img" style="background-image: url('box18.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box7 box">
+    <div class="box-cont">
+        <h2>Beds & curtons</h2>
+    <div class="box-img" style="background-image: url('box8.jpg');"></div>
+       <p>See more</p>
+</div>
+</div><div class="box8 box">
+    <div class="box-cont">
+        <h2>Story Books</h2>
+    <div class="box-img" style="background-image: url('box9.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box9 box">
+    <div class="box-cont">
+        <h2> Mirrors & Lights</h2>
+    <div class="box-img" style="background-image: url('box13.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box10 box">
+    <div class="box-cont">
+        <h2>Bed sheets</h2>
+    <div class="box-img" style="background-image: url('box14.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box11 box">
+    <div class="box-cont">
+        <h2>MakeUP Brushes</h2>
+    <div class="box-img" style="background-image: url('box15.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+<div class="box12 box">
+    <div class="box-cont">
+        <h2>Eyeliners & Lipstics</h2>
+    <div class="box-img" style="background-image: url('box16.jpg');"></div>
+       <p>See more</p>
+</div>
+</div>
+</div>
+
+<footer>
+    <div class="foot-panel1">
+        Back to Top
+    </div>
+
+    <div class="foot-panel2">
+        <ul>
+            <p>Get to Know Us</p>
+<a>Careers</a>
+<a>Blog</a>
+<a>About Amazon</a>
+<a>Investor Relations</a>
+<a>Amazon Devices</a>
+<a>Amazon Science</a>
+</ul>
+<ul>
+    <p>Get to Know Us</p>
+    <a>Careers</a>
+    <a>Blog</a>
+    <a>About Amazon</a>
+    <a>Investor Relations</a>
+    <a>Amazon Devices</a>
+    <a>Amazon Science</a>
+    </ul>
+    <ul> <p>Get to Know Us</p>
+        <a>Careers</a>
+        <a>Blog</a>
+        <a>About Amazon</a>
+        <a>Investor Relations</a>
+        <a>Amazon Devices</a>
+        <a>Amazon Science</a>
+        </ul>
+        <ul>
+            <p>Get to Know Us</p>
+            <a>Careers</a>
+            <a>Blog</a>
+            <a>About Amazon</a>
+            <a>Investor Relations</a>
+            <a>Amazon Devices</a>
+            <a>Amazon Science</a>
+            </ul>
+    </div>
+
+    <div class="foot-panel3">
+       
+        <div class="logo1">
+            <img src="amazon-logo.png" height="52px" width="113px">
+        </div>
+    </div>
+      <div class="foot-panel4">
+    <div class="pages">
+        <a>Conditions of Use</a>
+        <a>Privacy Notice</a>
+        <a>Your Ads Privacy choices</a>
+    </div>
+    <div class="copyright">
+        © 1996-2024, Amazon.com, Inc. or its affiliates
+    </div>
+</div>
+</footer>
+</body>
+</html>
